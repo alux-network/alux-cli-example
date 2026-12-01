@@ -24,18 +24,18 @@ dependencies = [
 
 [[package]]
 name = "alux-ext"
-version = "0.3.0"
+version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9f6e2a0af7ac91d83d732a205182ab6b993703e35ca2e76d743c6ebf9a76be94"
+checksum = "695f1642dfc8279560c95d289cf8f78cb1b7a5c5399c182e1596ba28b80cb025"
 dependencies = [
  "alux-ext-macros",
 ]
 
 [[package]]
 name = "alux-ext-macros"
-version = "0.7.0"
+version = "0.7.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7ad6b5a72107b99a7a89a1f6c752debcad267c4ef6bd45463f2ea4f85eacf068"
+checksum = "53e266fe621ed04f2251c7931658964127b19f5ed4e84be1bf445fb80afe77e4"
 dependencies = [
  "proc-macro2",
  "quote",
