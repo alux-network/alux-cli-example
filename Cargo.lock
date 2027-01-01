@@ -4,9 +4,9 @@ version = 4
 
 [[package]]
 name = "alux-cli"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "48790375d5343da19c4b78572817f22983f8098669120a25854c2179ab7f8607"
+checksum = "7e19375f068cfc0b59ae72c837aa192c288d52d5e6bba282ad470a81ae218e5c"
 dependencies = [
  "alux-ext",
  "alux-shape",
@@ -24,18 +24,18 @@ dependencies = [
 
 [[package]]
 name = "alux-ext"
-version = "0.3.0"
+version = "0.3.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9f6e2a0af7ac91d83d732a205182ab6b993703e35ca2e76d743c6ebf9a76be94"
+checksum = "30667bb0138cdb162b28f1ebbda98b908156972e503bf5057daf48a0cfe879bb"
 dependencies = [
  "alux-ext-macros",
 ]
 
 [[package]]
 name = "alux-ext-macros"
-version = "0.7.0"
+version = "0.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7ad6b5a72107b99a7a89a1f6c752debcad267c4ef6bd45463f2ea4f85eacf068"
+checksum = "9524a58477dd2967ce461850b1ec8c60713f540c70ebc8438a94897748c13e57"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -44,9 +44,9 @@ dependencies = [
 
 [[package]]
 name = "alux-shape"
-version = "0.3.0"
+version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a411c42cd62a040fa46f7171ee154b5b1fa85442f1de416e62e8d424711cb61e"
+checksum = "da2478951d1b7b6ae25b9adf5095a1af6dbaacc85513ca85e8220be34180f386"
 dependencies = [
  "alux-ext",
  "alux-shape-macros",
@@ -54,12 +54,23 @@ dependencies = [
 
 [[package]]
 name = "alux-shape-macros"
-version = "0.3.0"
+version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "27b4bbab7165deb212581402be92c2ac69cbe5aa2e9c4512e5ce56e28d524c83"
+checksum = "666b08f1fb672cc5768dc14129e972d59e58c1d70da8bce8b36a12b1c4c0668a"
 dependencies = [
+ "alux-shape-syn",
  "proc-macro2",
  "quote",
+ "syn",
+]
+
+[[package]]
+name = "alux-shape-syn"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b65719f07c9261e80a736fa3a366d2e1bf62e1fd9239c8ec4d9d38b89a88a229"
+dependencies = [
+ "proc-macro2",
  "syn",
 ]
 
